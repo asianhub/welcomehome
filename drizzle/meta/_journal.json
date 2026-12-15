@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793169670548,
+      "tag": "0000_living_nighthawk",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793195361149,
+      "tag": "0001_ambiguous_talos",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794286966070,
+      "tag": "0002_jittery_morlun",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1794659272670,
+      "tag": "0003_learning_preferences",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1794921082576,
+      "tag": "0004_lesson_reviews",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1795268797204,
+      "tag": "0005_coordination_messages",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1795444101007,
+      "tag": "0006_availability_blocks",
+      "breakpoints": true
+    }
+  ]
+}
