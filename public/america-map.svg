@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430">
+<!-- Natural Earth 1:110m Admin 0 Countries, public domain. -->
+<defs><filter id="edge" x="-8%" y="-8%" width="116%" height="116%">
+  <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="outline"/>
+  <feFlood flood-color="#dce2ba" flood-opacity=".75"/>
+  <feComposite in2="outline" operator="in"/>
+  <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<g stroke="#81976b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" filter="url(#edge)">
+  <path id="honduras" fill="#b4c9a3" d="M479.2,228.3L458.6,227.0L450.3,235.2L429.5,243.0L414.3,243.1L401.0,250.7L389.0,248.0L378.8,238.8L372.5,240.6L364.8,254.9L359.1,254.4L358.1,266.7L337.1,283.3L326.1,290.4L319.9,297.8L302.2,285.7L289.3,301.7L276.8,301.3L262.7,302.7L264.0,332.2L255.2,332.7L247.7,346.5L229.0,348.9L218.6,330.1L200.4,324.9L204.6,300.9L196.4,294.4L184.1,290.1L157.8,297.3L155.5,289.2L137.4,279.6L124.5,267.6L106.8,262.6L119.3,247.3L114.5,235.5L118.7,224.0L147.2,207.2L174.5,184.3L180.7,186.7L193.9,176.1L211.1,175.3L216.6,180.2L225.9,177.2L253.8,182.6L281.5,181.0L300.8,174.4L307.9,167.7L327.0,170.8L341.4,174.9L357.1,173.5L369.0,168.2L396.4,176.6L405.9,177.9L424.2,189.1L441.6,202.6L463.4,211.7L479.2,228.3Z"/>
+</g>
+</svg>
